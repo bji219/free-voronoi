@@ -28,6 +28,10 @@ header {
 .tagline { margin: 0; color: var(--dim); font-size: 13px; flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .gh { color: var(--dim); text-decoration: none; font-size: 13px; border: 1px solid var(--line); padding: 5px 12px; border-radius: 6px; }
 .gh:hover { color: var(--text); border-color: var(--dim); }
+.kofi { color: #15171c; background: var(--accent); text-decoration: none; font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 6px; white-space: nowrap; }
+.kofi:hover { filter: brightness(1.1); }
+#empty p.shop { margin-top: 14px; font-size: 13px; pointer-events: auto; }
+#empty p.shop a { color: var(--accent); }
 
 main { flex: 1; display: flex; min-height: 0; }
 #panel {
